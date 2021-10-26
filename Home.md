@@ -17,9 +17,6 @@ In:| the path to the assembly
 Out:| list of classes in that assembly
 Example(s):|	|\| show \| classes in \| RestTests.dll \|
 
-
-### Create Object From
-
 ||**Create Object From**|
 --|--
 Description:|Create a new object from a string. It will establish the format by trying to parse it into each of the supported formats, and using the format for which parsing succeeds.
