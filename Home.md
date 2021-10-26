@@ -6,9 +6,8 @@ Welcome to the Sandbox wiki!
 ||
 |<table><tr><th>Classes In</th><th>Return a list of classes in an assembly</th</tr><tr><td>In: the path to the assembly</td><td>Out: list of classes in that assembly</td></tr><tr><td>Example(s):</td><td>\| show \| classes in \| RestTests.dll \|</td></tr></table>|
 
-|||
-|--|--|
 **Create Object From**|Create a new object from a string. It will establish the format by trying to parse it into each of the supported formats, and using the format for which parsing succeeds. 
+--|--
 In: the string to be transformed|Out: the object, to be assigned to a FitNesse symbol
 Example(s):	|\| $body= \| Create Object From \| {} \|
 Note:| Parsing a string to text always succeeds. So if the string can’t be parsed to JSON or XML, it will return as a TEXT object
