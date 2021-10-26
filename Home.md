@@ -23,10 +23,10 @@ Out:|the object, to be assigned to a FitNesse symbol
 Example(s):|\| $body= \| Create Object From \| {} \|
 Note:| Parsing a string to text always succeeds. So if the string can’t be parsed to JSON or XML, it will return as a TEXT object
 
-|| \| Create \| *type* \| Object From \| *string* \||
+|| \| Create \| *object type* \| Object From \| *string* \||
 --|:--
 Description:|Create a new object of a specified type from a string
 In:|the required object type, the string to be transformed
 Out:|the object, to be assigned to a FitNesse symbol
 Example(s):|\| $body= \| create \| text \| object from \| {} \|
-Note:|Valid values for object type are json, text and xml
+Note:|Valid values for *object type* are json, text and xml
