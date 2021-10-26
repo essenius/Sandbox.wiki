@@ -20,16 +20,17 @@ Example(s):|	|\| show \| classes in \| RestTests.dll \|
 
 ### Create Object From
 
-|Create Object From|Create a new object from a string. It will establish the format by trying to parse it into each of the supported formats, and using the format for which parsing succeeds.|
-:--|:--
-In|the string to be transformed
-Out|the object, to be assigned to a FitNesse symbol
-Example(s)|\| $body= \| Create Object From \| {} \|
+||**Create Object From**|
+--|--
+Description:|Create a new object from a string. It will establish the format by trying to parse it into each of the supported formats, and using the format for which parsing succeeds.
+In:|the string to be transformed
+Out:|the object, to be assigned to a FitNesse symbol
+Example(s):|\| $body= \| Create Object From \| {} \|
 Note:| Parsing a string to text always succeeds. So if the string can’t be parsed to JSON or XML, it will return as a TEXT object
 
-
-**Create Object From**|Create a new object of a specified type from a string
-* In: the required object type, <br/>the string to be transformed
-* Out: the object, to be assigned to a FitNesse symbol
-* Example(s):	|\| $body= \| create \| text \| object from \| {} \|
-* Note: |Valid values for object type are json, text and xml
+||**Create Object From**|
+Description|Create a new object of a specified type from a string
+In:|the required object type, <br/>the string to be transformed
+Out:|the object, to be assigned to a FitNesse symbol
+Example(s):|\| $body= \| create \| text \| object from \| {} \|
+Note:|Valid values for object type are json, text and xml
