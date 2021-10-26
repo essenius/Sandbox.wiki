@@ -16,7 +16,7 @@ Note:| Parsing a string to text always succeeds. So if the string can’t be par
 
 Create Object From|Create a new object of a specified type from a string
 --|--
-|<img width=200/>|<img width=500/>|
+|<img width='200'/>|<img width='500'/>|
 In: the required object type, <br/>the string to be transformed|Out: the object, to be assigned to a FitNesse symbol
 Example(s):	|\| $body= \| create \| text \| object from \| {} \|
 Note: |Valid values for object type are json, text and xml
