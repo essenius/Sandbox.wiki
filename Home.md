@@ -8,7 +8,7 @@ Out:|whether or not the operation succeeded
 Example(s):|	|\| Add \| $contributor \| to \| $article \| at \| //a:entry[2]//m:properties \|
 Note:|not supported for text objects
 
-||\| Classes In \| *assembly* \||
+||\| Classes In \| *assembly path* \||
 --|:--
 Description:|Return a list of classes in an assembly|
 In:| the path to the assembly
