@@ -2,7 +2,7 @@ Welcome to the Sandbox wiki!
 
 |Add To At|Add the content of an object into another object
 :--|:--
-in:|the object to add,<br/>the object to be added to,<br/>the locator where it needs to be added
+in:|the object to add, the object to be added to, the locator where it needs to be added
 Out:|whether or not the operation succeeded
 Example(s):|	|\| Add \| $contributor \| to \| $article \| at \| //a:entry[2]//m:properties \|
 Note:|not supported for text objects
