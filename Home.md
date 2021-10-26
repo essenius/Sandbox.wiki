@@ -8,6 +8,7 @@ Welcome to the Sandbox wiki!
 
 **Create Object From**|Create a new object from a string. It will establish the format by trying to parse it into each of the supported formats, and using the format for which parsing succeeds. 
 --|--
+|<img width=200/>|<img width=500/>|
 In: the string to be transformed|Out: the object, to be assigned to a FitNesse symbol
 Example(s):	|\| $body= \| Create Object From \| {} \|
 Note:| Parsing a string to text always succeeds. So if the string can’t be parsed to JSON or XML, it will return as a TEXT object
