@@ -8,7 +8,7 @@ Welcome to the Sandbox wiki!
 
 ### Create Object From
 
-|### Create Object From|Create a new object from a string. It will establish the format by trying to parse it into each of the supported formats, and using the format for which parsing succeeds.|
+|Create Object From|Create a new object from a string. It will establish the format by trying to parse it into each of the supported formats, and using the format for which parsing succeeds.|
 --|--
 In|the string to be transformed
 Out|the object, to be assigned to a FitNesse symbol
