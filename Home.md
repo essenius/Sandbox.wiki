@@ -1,6 +1,6 @@
 Welcome to the Sandbox wiki!
 
-||**Add To At**|
+||**Add \|object\|To\|object\|At\|locator\|**|
 --|:--
 Description:|Add the content of an object into another object
 In:|the object to add, the object to be added to, the locator where it needs to be added
