@@ -26,16 +26,16 @@ classDiagram
 
 ```mermaid
 classDiagram
-    Program ..>CollectionCleaner
-    Program ..>Logger
+    Program ..> CollectionCleaner
+    Program ..> Logger
     CollectionCleaner ..> ProjectCleaner
     CollectionCleaner ..> ProjectListProvider
     ProjectCleaner ..> Command
     ProjectCleaner ..> Logger
-    Program ..>LogParser
-    LogParser ..>Command
-    LogParser ..>ExtensionClass
+    Program ..> LogParser
+    LogParser ..> Command
+    LogParser ..> ExtensionClass
     Command ..> Logger
-    LogParser ..>Logger
+    LogParser ..> Logger
 ```
 
